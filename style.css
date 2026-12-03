@@ -1,0 +1,413 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e5e5e5;
+  font-family: "Irish Grover", cursive;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.page {
+  position: relative;
+  width: 595px;
+  height: 842px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.page > * {
+  position: absolute;
+}
+
+.box {
+  background: #f0eee8;
+  border: 1px solid #000;
+  border-radius: 10px;
+}
+
+.header-box {
+  left: 27px;
+  top: 27px;
+  width: 546px;
+  height: 182px;
+  border-radius: 0;
+}
+
+.contacts-box {
+  left: 27px;
+  top: 229px;
+  width: 235px;
+  height: 429px;
+}
+
+.skills-box {
+  left: 279px;
+  top: 229px;
+  width: 294px;
+  height: 199px;
+}
+
+.work-box {
+  left: 279px;
+  top: 448px;
+  width: 294px;
+  height: 371px;
+}
+
+.hobby-box {
+  left: 27px;
+  top: 678px;
+  width: 235px;
+  height: 141px;
+  background: #a63535;
+  border: 1px solid #000;
+  border-radius: 10px;
+}
+
+.photo {
+  left: 39px;
+  top: 40px;
+  width: 155px;
+  height: 155px;
+  border: 1px solid #000;
+  border-radius: 50%;
+  background: url("img/poza.jpg") no-repeat;
+  background-size: 200px auto;
+  background-position: -24px -20px;
+}
+
+.name {
+  left: 188px;
+  top: 33px;
+  width: 390px;
+  font-size: 28px;
+  font-weight: 400;
+  text-align: center;
+  color: #a63535;
+}
+
+.role {
+  left: 255px;
+  top: 63px;
+  width: 304px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.intro {
+  left: 273px;
+  top: 98px;
+  width: 268px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.sq {
+  width: 27px;
+  height: 27px;
+  background: #a63535;
+  border: 1.6px solid #000;
+}
+
+.sq-contacts {
+  left: 36px;
+  top: 238px;
+}
+
+.sq-education {
+  left: 36px;
+  top: 381px;
+}
+
+.sq-skills {
+  left: 289px;
+  top: 239px;
+  width: 28px;
+  height: 28px;
+}
+
+.sq-work {
+  left: 287px;
+  top: 456px;
+  width: 23px;
+  height: 23px;
+}
+
+.sq-hobby {
+  left: 45px;
+  top: 696px;
+  background: #f0eee8;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.title-contacts {
+  left: 62px;
+  top: 241px;
+  width: 102px;
+}
+
+.title-education {
+  left: 62px;
+  top: 384px;
+  width: 102px;
+  font-size: 17px;
+}
+
+.title-skills {
+  left: 317px;
+  top: 242px;
+  width: 110px;
+  font-size: 20px;
+}
+
+.title-work {
+  left: 310px;
+  top: 459px;
+  width: 91px;
+  font-size: 16px;
+}
+
+.title-hobby {
+  left: 72px;
+  top: 698px;
+  width: 106px;
+  font-size: 19px;
+}
+
+.icon-phone {
+  left: 45px;
+  top: 286px;
+  width: 15px;
+  height: 15px;
+}
+
+.icon-insta {
+  left: 43px;
+  top: 342px;
+  width: 16px;
+  height: 16px;
+}
+
+.icon-mail {
+  left: 42px;
+  top: 317px;
+  width: 17px;
+  height: 15px;
+}
+
+.contact {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 11px;
+  color: #000;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.phone {
+  left: 68px;
+  top: 287px;
+}
+
+.mail {
+  left: 68px;
+  top: 316px;
+}
+
+.insta {
+  left: 69px;
+  top: 344px;
+}
+
+.education {
+  left: 40px;
+  top: 440px;
+  width: 203px;
+}
+
+.school {
+  font-size: 17px;
+  color: #a63535;
+}
+
+.school-two {
+  margin-top: 24px;
+  font-size: 16px;
+}
+
+.detail {
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+.skill {
+  left: 296px;
+  font-size: 17.5px;
+  white-space: nowrap;
+}
+
+.skill-1 {
+  top: 287px;
+}
+
+.skill-2 {
+  top: 311px;
+}
+
+.skill-3 {
+  top: 335px;
+}
+
+.skill-4 {
+  top: 359px;
+}
+
+.skill-5 {
+  top: 383px;
+}
+
+.bar {
+  left: 436px;
+  width: 110px;
+  height: 12px;
+  background: #a63535;
+  border: 1px solid #000;
+  border-radius: 10px;
+}
+
+.bar i {
+  position: absolute;
+  right: -1px;
+  top: -1px;
+  height: 12px;
+  background: #000;
+  border-radius: 10px;
+}
+
+.bar-1 {
+  top: 293px;
+}
+
+.bar-2 {
+  top: 317px;
+}
+
+.bar-3 {
+  top: 341px;
+}
+
+.bar-4 {
+  top: 365px;
+}
+
+.bar-5 {
+  top: 389px;
+}
+
+.work {
+  left: 292px;
+  top: 497px;
+  width: 264px;
+  font-size: 11.5px;
+}
+
+.job {
+  color: #a63535;
+}
+
+.work ul {
+  margin-left: 4px;
+  padding-left: 12px;
+}
+
+.work li {
+  margin-bottom: 1px;
+}
+
+.hobby-title {
+  left: 35px;
+  top: 686px;
+  width: 169px;
+  height: 47px;
+  border: 1.6px solid #000;
+}
+
+.hobby-icon {
+  top: 749px;
+  width: 41px;
+  height: 41px;
+}
+
+.icon-fotbal {
+  left: 35px;
+}
+
+.icon-games {
+  left: 92px;
+}
+
+.icon-workout {
+  left: 153px;
+}
+
+.icon-travel {
+  left: 214px;
+  top: 753px;
+  width: 35px;
+  height: 35px;
+}
+
+.hobby-label {
+  top: 790px;
+  font-size: 14px;
+  color: #ffffff;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.label-fotbal {
+  left: 28px;
+  width: 57px;
+}
+
+.label-games {
+  left: 86px;
+  width: 57px;
+}
+
+.label-workout {
+  left: 144px;
+  width: 60px;
+}
+
+.label-travel {
+  left: 202px;
+  width: 60px;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+    padding: 0;
+  }
+
+  .page {
+    zoom: 1.3346;
+  }
+}
